@@ -39,21 +39,19 @@
 
 ```
 cupt/
-├── README.md                          # 项目说明文档
-├── .gitignore                         # Git 忽略规则
-├── 3swinging sound tube .pdf          # Problem 3 赛题 PDF
-├── 8Soap Membrane Filter .pdf         # Problem 8 赛题 PDF
-├── 12Polygon Vortex.pdf               # Problem 12 赛题 PDF
-├── docs/                              # 竞赛背景文档
-│   ├── background.md                  # CUPT 竞赛背景介绍
-│   ├── team.md                        # 参赛队伍信息
-│   ├── achievements.md                # 竞赛成绩与经历
-│   ├── project-structure.md           # 项目组织结构
-│   └── timeline.md                    # 竞赛时间线
-├── solutions/                         # 赛题概要
-│   └── index.md                       # 赛题概要索引
-└── profiles/                          # 队员资料
-    └── wangbeichuan.md                # 王北川竞赛经历
+├── README.md                              # 项目说明文档
+├── .gitignore                             # Git 忽略规则
+├── problem-03-swinging-sound-tube.pdf     # Problem 3 赛题 PDF
+├── problem-08-soap-membrane-filter.pdf    # Problem 8 赛题 PDF
+├── problem-12-polygon-vortex.pdf          # Problem 12 赛题 PDF
+├── docs/                                  # 竞赛背景文档
+│   ├── background.md                      # CUPT 竞赛背景介绍
+│   ├── team.md                            # 参赛队伍信息
+│   ├── achievements.md                    # 竞赛成绩与经历
+│   ├── project-structure.md               # 项目组织结构
+│   └── timeline.md                        # 竞赛时间线
+└── profiles/                              # 队员资料
+    └── wangbeichuan.md                    # 王北川竞赛经历
 ```
 
 ## 参赛赛题
@@ -64,7 +62,7 @@ cupt/
 
 **涉及领域**：声学、流体力学、共振
 
-[查看赛题 PDF →](3swinging%20sound%20tube%20.pdf)
+[查看赛题 PDF →](problem-03-swinging-sound-tube.pdf)
 
 ### Problem 8: Soap Membrane Filter（肥皂膜过滤器）
 
@@ -72,7 +70,7 @@ cupt/
 
 **涉及领域**：表面张力、膜振动、声学
 
-[查看赛题 PDF →](8Soap%20Membrane%20Filter%20.pdf)
+[查看赛题 PDF →](problem-08-soap-membrane-filter.pdf)
 
 ### Problem 12: Polygon Vortex（多边形漩涡）
 
@@ -80,7 +78,7 @@ cupt/
 
 **涉及领域**：流体力学、非线性动力学
 
-[查看赛题 PDF →](12Polygon%20Vortex.pdf)
+[查看赛题 PDF →](problem-12-polygon-vortex.pdf)
 
 ## 文档说明
 
@@ -90,10 +88,6 @@ cupt/
   - [achievements.md](docs/achievements.md) - 竞赛成绩
   - [project-structure.md](docs/project-structure.md) - 项目组织
   - [timeline.md](docs/timeline.md) - 竞赛时间线
-
-- **solutions/** - 赛题概要
-  - 各赛题的简要描述和核心物理原理
-  - 详细解题思路参见对应赛题 PDF
 
 - **profiles/** - 队员个人资料
 
