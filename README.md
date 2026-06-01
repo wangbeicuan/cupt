@@ -1,6 +1,6 @@
 # CUPT - 中国大学生物理学术竞赛
 
-重庆大学 CUPT 参赛团队的项目仓库，包含竞赛背景、解题思路和参赛经历。
+重庆大学 CUPT 参赛团队的项目仓库，包含竞赛背景、赛题资料和参赛经历。
 
 ## 项目介绍
 
@@ -9,7 +9,7 @@
 本仓库整理了重庆大学 2020 年 CUPT 参赛的相关资料，包括：
 - 竞赛背景介绍
 - 参赛队伍信息
-- 赛题解题思路
+- 赛题概要和原始 PDF
 - 个人竞赛经历
 
 ## 2020 年参赛队伍
@@ -27,6 +27,14 @@
 - 何剑锋
 - 王少明
 
+## 竞赛成绩
+
+| 时间 | 赛事 | 成绩 |
+|------|------|------|
+| 2020 年 5 月 | 重庆大学校赛 | 一等奖 |
+| 2020 年 8 月 | 西南地区赛 | 一等奖 |
+| 2020 年 10 月 | 全国总决赛（CUPT） | 三等奖 |
+
 ## 项目结构
 
 ```
@@ -41,11 +49,9 @@ cupt/
 │   ├── team.md                        # 参赛队伍信息
 │   ├── achievements.md                # 竞赛成绩与经历
 │   ├── project-structure.md           # 项目组织结构
-│   ── timeline.md                    # 竞赛时间线
-── solutions/                         # 解题思路文档
-│   ├── 3-swinging-sound-tube.md       # Problem 3 解题思路
-│   ├── 8-soap-membrane-filter.md      # Problem 8 解题思路
-│   └── 12-polygon-vortex.md           # Problem 12 解题思路
+│   └── timeline.md                    # 竞赛时间线
+├── solutions/                         # 赛题概要
+│   └── index.md                       # 赛题概要索引
 └── profiles/                          # 队员资料
     └── wangbeichuan.md                # 王北川竞赛经历
 ```
@@ -58,7 +64,7 @@ cupt/
 
 **涉及领域**：声学、流体力学、共振
 
-[查看解题思路 →](solutions/3-swinging-sound-tube.md)
+[查看赛题 PDF →](3swinging%20sound%20tube%20.pdf)
 
 ### Problem 8: Soap Membrane Filter（肥皂膜过滤器）
 
@@ -66,7 +72,7 @@ cupt/
 
 **涉及领域**：表面张力、膜振动、声学
 
-[查看解题思路 →](solutions/8-soap-membrane-filter.md)
+[查看赛题 PDF →](8Soap%20Membrane%20Filter%20.pdf)
 
 ### Problem 12: Polygon Vortex（多边形漩涡）
 
@@ -74,7 +80,7 @@ cupt/
 
 **涉及领域**：流体力学、非线性动力学
 
-[查看解题思路 →](solutions/12-polygon-vortex.md)
+[查看赛题 PDF →](12Polygon%20Vortex.pdf)
 
 ## 文档说明
 
@@ -85,11 +91,9 @@ cupt/
   - [project-structure.md](docs/project-structure.md) - 项目组织
   - [timeline.md](docs/timeline.md) - 竞赛时间线
 
-- **solutions/** - 解题思路文档
-  - 包含物理原理分析
-  - 实验设计方案
-  - 理论计算方法
-  - 参考文献
+- **solutions/** - 赛题概要
+  - 各赛题的简要描述和核心物理原理
+  - 详细解题思路参见对应赛题 PDF
 
 - **profiles/** - 队员个人资料
 
